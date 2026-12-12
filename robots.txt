@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://masrywaleed77-arch.github.io/kowafer-bedaya/sitemap.xml
+Sitemap: https://bedaya-salon.github.io/sitemap.xml
